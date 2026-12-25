@@ -1,0 +1,13 @@
+# Local build output and disposable Rainmeter profiles
+/build/
+/.handoff/
+
+# IDE and Python artifacts
+/.vs/
+__pycache__/
+*.pyc
+*.user
+
+# Runtime state and diagnostics
+*.settings
+render.csv

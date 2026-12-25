@@ -1,0 +1,7 @@
+Copyright (c) 2026 Sol 6.2 and sharaj00.
+
+Original project code, skin, documentation and the Bunny.fbx demonstration model (by sharaj00) are licensed under the GNU General Public License version 3 (GPL-3.0-only). See LICENSE. The software is provided without warranty as described in the license.
+
+Third-party components retain their own licenses and notices, including the Rainmeter SDK (GPL-2.0-or-later) and Intel CMAA2 (Apache-2.0). See vendor/ for their respective terms. Generated development fixtures remain available under CC0 1.0 as documented in docs/usage.md.
+
+Corresponding source and build instructions: https://github.com/Sharaj00/HologramD3D11/tree/v2.0.0

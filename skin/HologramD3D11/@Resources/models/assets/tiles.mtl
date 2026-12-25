@@ -1,0 +1,5 @@
+newmtl Grid
+Kd 1 1 1
+map_Kd grid.png
+newmtl Orange
+Kd 0.9 0.15 0.03

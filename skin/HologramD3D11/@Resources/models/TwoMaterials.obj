@@ -1,0 +1,15 @@
+mtllib assets/tiles.mtl
+v -1 -0.7 0
+v 0 -0.7 0
+v 0 0.7 0
+v -1 0.7 0
+v 1 -0.7 0
+v 1 0.7 0
+vt 0 0
+vt 1 0
+vt 1 1
+vt 0 1
+usemtl Grid
+f 1/1 2/2 3/3 4/4
+usemtl Orange
+f 2/1 5/2 6/3 3/4
